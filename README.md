@@ -8,4 +8,6 @@ Static site for GitHub Pages: landing page, Privacy Policy and Support.
 
 Support contact: `fluentnest.apps@gmail.com` (used in `privacy.html` and `support.html`).
 
-No build step, no external fonts, scripts, cookies or trackers.
+No build step, no external fonts, scripts, cookies or trackers. 
+
+
